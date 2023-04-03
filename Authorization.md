@@ -16,4 +16,4 @@ curl -X 'POST' \
 }
 ```
 
-where `accessToken` is used for authorization and 'refreshToken' - for receiving a new `accessToken` when the last one is expired.
+where `accessToken` is used for authorization and `refreshToken` - for receiving a new `accessToken` when the last one is expired.
