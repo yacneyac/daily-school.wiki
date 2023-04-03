@@ -1,6 +1,6 @@
 [JWT](https://jwt.io/) is used for authorization users in the DailySchool.
 
-**Login User API:**
+**Login User**
 
 ```
 curl -X 'POST' \
@@ -17,7 +17,7 @@ curl -X 'POST' \
 ```
 where `accessToken` is used for authorization and `refreshToken` - for receiving a new `accessToken` when the last one is expired.
 
-**Refresh access token**
+**Refresh Access Token**
 
 ```
 curl -X 'POST' \
