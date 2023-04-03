@@ -15,5 +15,19 @@ curl -X 'POST' \
   "tokenType": "bearer"
 }
 ```
-
 where `accessToken` is used for authorization and `refreshToken` - for receiving a new `accessToken` when the last one is expired.
+
+**Refresh access token**
+
+```
+curl -X 'POST' \
+  'http://127.0.0.1:8000/auth/refresh-token' \
+  -H 'accept: application/json' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0eXBlIjoicmVmcmVzaF90b2tlbiIsImV4cCI6MTY4MDU2NDg5MywiaWF' \
+  -d ''
+
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0eXBlIjo",
+  "tokenType": "bearer"
+}
+```
